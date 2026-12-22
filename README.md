@@ -39,7 +39,11 @@ Run the whole app on your computer, with a local PostgreSQL database, sign-in, a
 ```bash
 npm install
 aws amplifygen3 local run
+aws amplifygen3 local stop
+aws amplifygen3 local destroy
+aws amplifygen3 app list
 ```
+
 
 `local run` applies the migrations and starts the app at `http://localhost:3000`, the origin that the local backend trusts in `amplify.jsonc`. Local users and tasks stay on your computer. Without Docker or Finch, deploy to preview instead and test there.
 
